@@ -1,0 +1,4 @@
+"sales_bucket";"employee_count";"avg_salary";"avg_sales";"avg_sales_to_salary_ratio"
+"Medium Sales";52;119139.096154;75527.326923;0.6287103077
+"High Sales";33;150854.69697;121226.575758;0.8026222424
+"Low Sales";18;89263.944444;35252.888889;0.3905365556
