@@ -1,0 +1,1 @@
+SELECT * FROM staging_normalized.performance
